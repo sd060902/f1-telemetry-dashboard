@@ -13,6 +13,20 @@ Any other race will show an error. To load any race, run the app locally:
     pip install -r requirements.txt
     streamlit run app.py
 
+## Screenshots
+
+### Lap comparison
+![Lap comparison](screenshots/lap-comparison.png)
+
+### Tyre degradation
+![Tyre degradation](screenshots/tyre-degradation.png)
+
+### Race strategy
+![Race strategy](screenshots/race-strategy.png)
+
+### Driver stats
+![Driver stats](screenshots/driver-stats.png)
+
 # F1 Telemetry Dashboard
 
 Interactive Streamlit dashboard built on FastF1 telemetry: lap comparisons, tyre degradation, race strategy and per-driver telemetry stats.
