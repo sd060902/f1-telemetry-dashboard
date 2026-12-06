@@ -7,6 +7,9 @@ from pathlib import Path
 
 import fastf1
 
+import fastf1.logger
+fastf1.logger.set_log_level("DEBUG")
+
 CACHE_DIR = Path(__file__).parent / "cache"
 CACHE_DIR.mkdir(exist_ok=True)
 fastf1.Cache.enable_cache(str(CACHE_DIR))
