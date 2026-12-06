@@ -3,6 +3,7 @@ import streamlit as st
 import charts
 import data_loader as dl
 import processing as proc
+from datetime import date
 
 st.set_page_config(page_title="F1 Telemetry Dashboard", layout="wide")
 st.title("F1 Telemetry Dashboard")
@@ -22,7 +23,7 @@ def get_per_lap(_session, key):
 
 
 # ---- sidebar ---------------------------------------------------------------
-year = st.sidebar.selectbox("Season", list(range(2025, 2017, -1)))
+year = st.sidebar.selectbox("Season", list(range(date.today().year, 2017, -1)))
 event = st.sidebar.selectbox("Grand Prix", dl.get_event_names(year))
 stype = st.sidebar.selectbox("Session", ["R", "Q", "S", "FP1", "FP2", "FP3"])
 
